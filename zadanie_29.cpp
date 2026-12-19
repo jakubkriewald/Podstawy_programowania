@@ -1,3 +1,5 @@
+// https://www.codewars.com/kata/5ca24526b534ce0018a137b5
+
 #include <string>
 
 using namespace std;
